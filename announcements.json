@@ -1,14 +1,14 @@
 {
   "announcements": [
     {
-      "id": "20261127-001",
-      "title": "事前通知",
-      "message": "不具合修正したバージョンまた出ます"
+      "id": "20261129-001",
+      "title": "アプデ",
+      "message": "バージョン3出ました！"
     },
     {
-      "id": "20261127-002",
-      "title": "事前通知",
-      "message": "予定のリンクを置いておきます",
+      "id": "20261129-002",
+      "title": "アプデ",
+      "message": "ｱｲｺﾝからDLしてexeﾌｧｲﾙ上書を！",
       "url": "https://github.com/yamachiyannn/SokuNet/releases/download/v3/sokunet.exe"
     }
   ]
